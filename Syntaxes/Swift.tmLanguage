@@ -1551,7 +1551,7 @@
         <key>name</key>
         <string>meta.definition.type.$1.swift</string>
         <key>begin</key>
-        <string>\b(extension)\s+</string>
+        <string>(?&lt;!\.)\b(extension)\s+</string>
         <key>end</key>
         <string>(?&lt;=\})</string>
         <key>beginCaptures</key>

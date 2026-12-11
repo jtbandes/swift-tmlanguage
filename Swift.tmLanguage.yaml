@@ -541,7 +541,7 @@ repository:
 
   declarations-extension:
     name: meta.definition.type.$1.swift
-    begin: \b(extension)\s+
+    begin: (?<!\.)\b(extension)\s+
     end: (?<=\})
     beginCaptures:
       1: { name: storage.type.$1.swift }
