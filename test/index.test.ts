@@ -36,3 +36,10 @@ await test("import", () => {
     _`                          ~~~ entity.name.type.swift`,
   );
 });
+
+await test("declaration keywords as member names", () => {
+  assertScopes(
+    $`x = .extension`,
+    _.none("meta.definition.type.extension.swift"),
+  );
+});
