@@ -40,6 +40,7 @@ await test("import", () => {
 await test("declaration keywords as member names", () => {
   assertScopes(
     $`x = .extension`,
-    _.none("meta.definition.type.extension.swift"),
+    _`  ~            keyword.operator.custom.infix.swift`,
+    _`     ~~~~~~~~~ variable.other.swift`,
   );
 });
